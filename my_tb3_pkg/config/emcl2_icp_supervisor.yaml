@@ -1,0 +1,25 @@
+/**:
+  ros__parameters:
+    icp_score_topic: "/localization/als/icp_score"
+    alpha_topic: "/alpha"
+    initialpose_topic: "/initialpose"
+    mcl_pose_topic: "/mcl_pose"
+    reset_service_name: "/global_localization"
+
+    good_icp_score: 0.7
+    good_alpha: 0.7
+    rejected_zone_good_icp_score: 0.7
+    rejected_zone_good_alpha: 0.7
+    recovered_stable_sec: 5.0
+    local_search_timeout_sec: 20.0
+    reset_cooldown_sec: 6.0
+    retry_reset_timeout_sec: 4.0
+    rejected_pose_radius_m: 0.75
+    max_rejected_poses: 8
+    max_reset_burst: 4
+    startup_grace_sec: 3.0
+    invalid_score_is_bad: true
+    timer_period_sec: 0.5
+
+    status_topic: "/localization/emcl2/status"
+    is_localized_topic: "/localization/emcl2/is_localized"

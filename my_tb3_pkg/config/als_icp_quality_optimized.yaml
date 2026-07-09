@@ -1,0 +1,41 @@
+/**:
+  ros__parameters:
+    map_topic: "/map"
+    scan_topic: "/scan"
+    target_frame: "map"
+
+    occupied_threshold: 65
+    min_range: 0.12
+    max_range: 5.0
+    max_range_margin: 0.08
+    scan_stride: 5
+    max_scan_points: 100
+    max_iterations: 5
+    nearest_search_radius: 0.40
+    inlier_distance: 0.20
+    min_correspondences: 18
+    min_valid_scan_points: 24
+    convergence_translation_epsilon: 0.003
+    convergence_rotation_epsilon: 0.003
+    rmse_score_scale: 0.30
+    soft_score_sigma: 0.22
+    good_score_threshold: 0.45
+    smoothing_alpha: 0.25
+    invalid_hold_sec: 3.0
+    active_compute_period_sec: 1.25
+    localized_compute_period_sec: 5.0
+    tf_timeout_sec: 0.08
+    terminal_print_period_sec: 3.0
+
+    score_topic: "/localization/als/icp_score"
+    raw_score_topic: "/localization/als/icp_raw_score"
+    rmse_topic: "/localization/als/icp_rmse"
+    inlier_ratio_topic: "/localization/als/icp_inlier_ratio"
+    correction_translation_topic: "/localization/als/icp_correction_translation"
+    correction_yaw_topic: "/localization/als/icp_correction_yaw"
+    converged_topic: "/localization/als/icp_converged"
+    valid_points_topic: "/localization/als/icp_valid_points"
+    score_valid_topic: "/localization/als/icp_score_valid"
+    metrics_topic: "/localization/als/icp_metrics"
+    is_localized_topic: "/localization/emcl2/is_localized"
+    trigger_icp_check_service: "/localization/als/run_icp_check"

@@ -1,0 +1,55 @@
+/**:
+  ros__parameters:
+    odom_freq: 20
+    transform_tolerance: 0.2
+
+    global_frame_id: "map"
+    odom_frame_id: "odom"
+    footprint_frame_id: "base_footprint"
+    base_frame_id: "base_footprint"
+
+    laser_min_range: 0.12
+    laser_max_range: 5.0
+    scan_increment: 1
+
+    initial_pose_x: -3.0
+    initial_pose_y: 1.0
+    initial_pose_a: 0.0
+
+    num_particles: 1000
+    alpha_threshold: 0.35
+    open_space_threshold: 0.05
+    expansion_radius_position: 0.3
+    expansion_radius_orientation: 0.4
+    extraction_rate: 0.1
+    range_threshold: 0.3
+    sensor_reset: false
+
+    odom_fw_dev_per_fw: 0.19
+    odom_fw_dev_per_rot: 0.0001
+    odom_rot_dev_per_fw: 0.13
+    odom_rot_dev_per_rot: 0.2
+    laser_likelihood_max_dist: 0.2
+
+    reset_penalty_enabled: true
+    reset_penalty_radius: 0.9
+    reset_penalty_lateral_radius: 0.55
+    reset_penalty_yaw_radius: 0.7853981633974483
+    reset_penalty_factor: 0.2
+    reset_penalty_min_acceptance: 0.03
+    reset_penalty_max_zones: 10
+    reset_penalty_marker_enabled: true
+    reset_penalty_marker_topic: "/reset_penalty_zones"
+    reset_penalty_marker_z: 0.04
+    reset_penalty_marker_alpha: 0.35
+    reset_penalty_clear_on_localized: true
+
+    localization_tf_lock_enabled: true
+    pause_filter_when_localized: true
+    localization_tf_lock_topic: "/localization/emcl2/is_localized"
+    icp_score_topic: "/localization/als/icp_score"
+    best_transform_icp_weight: 0.7
+    best_transform_alpha_weight: 0.3
+    best_transform_min_icp: 0.45
+    best_transform_min_alpha: 0.55
+    best_transform_max_age_sec: 3.0
